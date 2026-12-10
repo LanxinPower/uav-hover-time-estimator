@@ -1,0 +1,9 @@
+mpn,series,architecture,capacity_ah,nominal_voltage_v,cell_specific_energy_wh_kg,max_continuous_c,pulse_discharge,cell_weight_g,weight_tolerance_g,dimensions_mm,discharge_temp_c,spec_url
+ER087187H040A,APEX,Semi-Solid-State,40,3.5,380 Wh/kg,3,7C for 10 s at 90% SOC,367,10,10.1 x 87 x 187,-40 to +60,https://www.lanxinpower.com/battery-cells/er087187h040a/
+ER074172H025B,APEX,Semi-Solid-State,25,3.48,372 Wh/kg,3,10C (confirm duration),Confirm via datasheet,,8 x 74 x 172,-40 to +60,https://www.lanxinpower.com/battery-cells/er074172h025b/
+ER087187H039B,RANGE,Semi-Solid-State,39,3.6,349 Wh/kg,5,10C for 10 s,394,10,11 x 87 x 187,-40 to +60,https://www.lanxinpower.com/battery-cells/er087187h039b/
+ER087187H039A,RANGE,Semi-Solid-State,39,3.6,329 Wh/kg,5,10C for up to 10 s,422,10,11 x 87 x 187,-40 to +60,https://www.lanxinpower.com/battery-cells/er087187h039a/
+ER087187H031A,RANGE,Semi-Solid-State,31,3.6,310 Wh/kg,6,10C for 10 s at 90% SOC,365,10,9.5 x 87 x 187,-40 to +60,https://www.lanxinpower.com/battery-cells/er087187h031a/
+ER104229H050B,POWER,Semi-Solid-State,50,3.63,285 Wh/kg,8,10C for 90 s,636,10,11.8 x 104 x 229,-40 to +60,https://www.lanxinpower.com/battery-cells/er104229h050b/
+ER104229H030A,POWER,Semi-Solid-State,30,3.75,Confirm via datasheet,12,20C for 10 s,545,10,10.3 x 104 x 229,-30 to +60,https://www.lanxinpower.com/battery-cells/er104229h030a/
+HR74172L028A,FRONTIER,Anode-Free,28,3.84,550 Wh/kg,3,4C for 10 s at 90% SOC,202,10,6 x 74 x 172,-30 to +60,https://www.lanxinpower.com/battery-cells/hr74172l028a/
